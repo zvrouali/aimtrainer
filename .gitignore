@@ -1,0 +1,9 @@
+# Build outputs
+*.exe
+*.dll
+*.o
+
+# Duplicate assets & unused vendored libraries
+src/thrree_d/
+third_party/
+src/run.txt
